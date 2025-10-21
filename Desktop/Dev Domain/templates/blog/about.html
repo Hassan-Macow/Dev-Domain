@@ -1,0 +1,130 @@
+{% extends 'base.html' %}
+
+{% block title %}About Us - Dev Domain{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="text-center mb-5">
+                <h1 class="text-gradient display-4 mb-4">About Dev Domain</h1>
+                <p class="lead text-muted">Sharing knowledge, experiences, and insights with the world</p>
+            </div>
+
+            <div class="card shadow-lg border-0">
+                <div class="card-body p-5">
+                    <div class="row align-items-center mb-5">
+                        <div class="col-md-4 text-center">
+                            <div class="logo-container mb-3" style="font-size: 3rem;">
+                                <span class="logo-dev">Dev</span>
+                                <span class="logo-domain">Domain</span>
+                            </div>
+                        </div>
+                        <div class="col-md-8">
+                            <h2 class="text-gradient">Our Mission</h2>
+                            <p class="lead">To create a platform where ideas flourish, knowledge is shared, and communities are built through meaningful conversations and authentic storytelling.</p>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="bg-success text-white rounded-circle d-flex align-items-center justify-content-center" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-lightbulb"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Innovation</h5>
+                                    <p class="text-muted">We embrace new ideas and cutting-edge technologies to deliver the best blogging experience.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="bg-info text-white rounded-circle d-flex align-items-center justify-content-center" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Community</h5>
+                                    <p class="text-muted">Building a vibrant community where readers and writers connect and engage in meaningful discussions.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="bg-warning text-dark rounded-circle d-flex align-items-center justify-content-center" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Learning</h5>
+                                    <p class="text-muted">Committed to continuous learning and sharing knowledge that helps others grow and succeed.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-md-6 mb-4">
+                            <div class="d-flex">
+                                <div class="flex-shrink-0">
+                                    <div class="bg-danger text-white rounded-circle d-flex align-items-center justify-content-center" 
+                                         style="width: 50px; height: 50px;">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                </div>
+                                <div class="flex-grow-1 ms-3">
+                                    <h5>Passion</h5>
+                                    <p class="text-muted">Driven by passion for technology, creativity, and the power of storytelling to inspire change.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <hr class="my-5">
+
+                    <div class="text-center">
+                        <h3 class="text-gradient mb-4">Why Choose Our Blog?</h3>
+                        <div class="row">
+                            <div class="col-md-4 mb-3">
+                                <i class="fas fa-mobile-alt fa-2x text-primary mb-2"></i>
+                                <h5>Mobile Friendly</h5>
+                                <p class="text-muted">Optimized for all devices and screen sizes</p>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <i class="fas fa-search fa-2x text-success mb-2"></i>
+                                <h5>Easy Search</h5>
+                                <p class="text-muted">Find content quickly with our powerful search</p>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <i class="fas fa-comments fa-2x text-info mb-2"></i>
+                                <h5>Interactive</h5>
+                                <p class="text-muted">Engage with authors and other readers</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="text-center mt-5">
+                        <h4 class="mb-3">Ready to Join Our Community?</h4>
+                        <p class="text-muted mb-4">Start reading, commenting, and sharing your thoughts with us!</p>
+                        <a href="{% url 'blog:post_list' %}" class="btn btn-primary btn-lg me-3">
+                            <i class="fas fa-book-open me-2"></i>Start Reading
+                        </a>
+                        <a href="{% url 'blog:contact' %}" class="btn btn-outline-primary btn-lg">
+                            <i class="fas fa-envelope me-2"></i>Contact Us
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
+
